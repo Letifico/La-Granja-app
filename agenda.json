@@ -1,7 +1,7 @@
 {
   "meta": {
     "nombre": "Agenda del Real Sitio",
-    "actualizado": "2026-09-29"
+    "actualizado": "2026-12-07"
   },
   "categorias": [
     {
@@ -423,17 +423,6 @@
       "lugar_nota": "Salón Siglo XXI del Ayuntamiento",
       "cartel": "https://raw.githubusercontent.com/Letifico/La-Granja-app/main/carteles/cigce-matar-al-presidente-2026.jpg",
       "descripcion": "Seminario «Matar al presidente. Cinco magnicidios en la historia de España» · sesión 5 de 5.\n\nEl ciclo repasa los asesinatos de cinco presidentes del Gobierno, de Prim a Carrero Blanco, para entender por qué ocurrieron y el contexto histórico de cada uno.\n\nPonentes: Sagrario Morán Blanco (Universidad Rey Juan Carlos) y José Mª Marín Arce (UNED).\nModera: Ángel Herrerín López (UNED).\n\nAcceso libre hasta completar aforo.\n\nOrganizan el Centro de Investigaciones Históricas (CIGCE), el Ayuntamiento del Real Sitio y el Centro Asociado de la UNED en Segovia, con Verescence."
-    },
-    {
-      "id": "ag-2026-12-05-canonigos-cartero-real",
-      "fecha": "2026-12-05",
-      "hora": "17:00",
-      "titulo": "Cartero Real · Crispín d'Olot",
-      "descripcion": "Navidad, magia y cantacuentos.\n\nEntrada: precio por confirmar.\n\nVenta de entradas:\n· Casa de la Cultura, de lunes a viernes de 9:00 a 14:00 y de 16:00 a 20:00\n· Oficina de Turismo del Real Sitio\n· Piscinas Municipales\n· Taquilla del teatro, el mismo día de la actuación",
-      "categoria": "teatro",
-      "lugar_nota": "Teatro Canónigos",
-      "entrada": true,
-      "cartel": "https://raw.githubusercontent.com/Letifico/La-Granja-app/main/carteles/teatro-canonigos-2026.jpg"
     }
   ]
 }
