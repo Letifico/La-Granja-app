@@ -430,6 +430,15 @@
       "lugar_nota": "Salón Siglo XXI del Ayuntamiento",
       "cartel": "https://raw.githubusercontent.com/Letifico/La-Granja-app/main/carteles/cigce-matar-al-presidente-2026.jpg",
       "descripcion": "Seminario «Matar al presidente. Cinco magnicidios en la historia de España» · sesión 5 de 5.\n\nEl ciclo repasa los asesinatos de cinco presidentes del Gobierno, de Prim a Carrero Blanco, para entender por qué ocurrieron y el contexto histórico de cada uno.\n\nPonentes: Sagrario Morán Blanco (Universidad Rey Juan Carlos) y José Mª Marín Arce (UNED).\nModera: Ángel Herrerín López (UNED).\n\nAcceso libre hasta completar aforo.\n\nOrganizan el Centro de Investigaciones Históricas (CIGCE), el Ayuntamiento del Real Sitio y el Centro Asociado de la UNED en Segovia, con Verescence."
+    },
+    {
+      "id": "ag-2026-12-31-tarde-vieja",
+      "fecha": "2026-12-31",
+      "hora": "17:30",
+      "titulo": "Tarde Vieja",
+      "descripcion": "De 17:30 a 21:00, sesión de DJ (@garlimdj) en la carpa de la plaza, para calentar motores antes de las campanadas.\n\nPor la mañana, la Charanga Chipirón recorre los bares:\n· 13:00 a 13:40 · El Globo\n· 13:40 a 14:20 · El Gallo\n· 14:20 a 15:00 · La Cebada\n\nOrganiza: Asociación La Granja en Fiestas.\nColaboran: La Cebada, Bar El Gallo y Bar El Globo.",
+      "categoria": "musica",
+      "lugar_nota": "Carpa · Plaza de los Dolores"
     }
   ]
 }
